@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://boumbick.github.io/sitemap.xml
